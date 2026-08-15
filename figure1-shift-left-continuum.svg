@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" role="img" aria-labelledby="fig1-title fig1-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+
+  <title id="fig1-title">The care continuum and the direction of the left shift</title>
+  <desc id="fig1-desc">A diagram of three care zones side by side. On the left, community and home, containing independent healthy living, volunteer-led exercise classes, GP and primary care, and community health. In the middle, residential care, containing home care packages and residential aged care. On the right, acute care, containing the emergency department, regional hospital and intensive care. Cost of care rises from left to right. Quality of life rises from bottom to top, so the boxes step downward as they move right. The timing and expertise required of intervention runs the other way, increasing toward the right. A shaded wedge points from right to left, indicating the intended direction of travel: moving both the population and its care toward settings that cost less and preserve more.</desc>
+
+  <defs>
+    <linearGradient id="topArrow" gradientUnits="userSpaceOnUse" x1="960" y1="0" x2="150" y2="0">
+      <stop offset="0"    stop-color="#1B75BC" stop-opacity="0.05"/>
+      <stop offset="0.45" stop-color="#1B75BC" stop-opacity="0.45"/>
+      <stop offset="1"    stop-color="#1064A8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="bottomArrow" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="1360" y2="0">
+      <stop offset="0"    stop-color="#1B75BC" stop-opacity="0.05"/>
+      <stop offset="0.45" stop-color="#1B75BC" stop-opacity="0.45"/>
+      <stop offset="1"    stop-color="#1064A8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="leftArrow" gradientUnits="userSpaceOnUse" x1="0" y1="740" x2="0" y2="95">
+      <stop offset="0"    stop-color="#1B75BC" stop-opacity="0.05"/>
+      <stop offset="0.45" stop-color="#1B75BC" stop-opacity="0.45"/>
+      <stop offset="1"    stop-color="#1064A8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="wedge" gradientUnits="userSpaceOnUse" x1="1390" y1="640" x2="150" y2="220">
+      <stop offset="0"    stop-color="#8CC63F" stop-opacity="0.10"/>
+      <stop offset="0.55" stop-color="#B5D96B" stop-opacity="0.42"/>
+      <stop offset="1"    stop-color="#EDE45C" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="820" fill="#FFFFFF"/>
+
+  <!-- TOP AXIS: Timing & Expertise of Intervention (points left) -->
+  <path d="M 960 42 L 196 42 L 196 25 L 148 47 L 196 69 L 196 52 L 960 52 Z" fill="url(#topArrow)"/>
+  <text x="980" y="54" font-size="22" fill="#58595B">Timing &amp; Expertise of Intervention</text>
+
+  <!-- LEFT AXIS: Quality of Life (points up) -->
+  <path d="M 52 742 L 52 148 L 35 148 L 57 100 L 79 148 L 62 148 L 62 742 Z" fill="url(#leftArrow)"/>
+  <text x="28" y="450" font-size="22" fill="#58595B" text-anchor="middle" transform="rotate(-90 28 450)">Quality of Life</text>
+
+  <!-- BOTTOM AXIS: Cost of Care (points right) -->
+  <path d="M 300 775 L 1318 775 L 1318 758 L 1366 780 L 1318 802 L 1318 785 L 300 785 Z" fill="url(#bottomArrow)"/>
+  <text x="130" y="789" font-size="22" fill="#58595B" font-weight="700">Cost of Care</text>
+
+  <!-- DIRECTIONAL WEDGE (sits behind the boxes) -->
+  <g>
+    <polygon points="1392,590 1392,690 255,300 255,180" fill="url(#wedge)"/>
+    <polygon points="114,190 286,150 224,330" fill="url(#wedge)"/>
+  </g>
+
+  <!-- ZONE 1: COMMUNITY & HOME -->
+  <text x="330" y="122" font-size="25" fill="#58595B" text-anchor="middle" letter-spacing="1.5">COMMUNITY &amp; HOME</text>
+  <rect x="112" y="140" width="437" height="572" rx="4" fill="none" stroke="#F0921E" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g fill="#F0921E">
+    <rect x="146" y="200" width="310" height="44" rx="8"/>
+    <rect x="176" y="252" width="352" height="44" rx="8"/>
+    <rect x="212" y="304" width="220" height="44" rx="8"/>
+    <rect x="240" y="356" width="212" height="44" rx="8"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#24292E" text-anchor="middle">
+    <text x="301" y="228">Independent Healthy Living</text>
+    <text x="352" y="280">Volunteer-Led Exercise Classes</text>
+    <text x="322" y="332">GP / Primary Care</text>
+    <text x="346" y="384">Community Health</text>
+  </g>
+
+  <!-- ZONE 2: RESIDENTIAL CARE -->
+  <text x="787" y="122" font-size="25" fill="#58595B" text-anchor="middle" letter-spacing="1.5">RESIDENTIAL CARE</text>
+  <rect x="569" y="140" width="437" height="572" rx="4" fill="none" stroke="#29ABE2" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g fill="#29ABE2">
+    <rect x="600" y="420" width="238" height="44" rx="8"/>
+    <rect x="654" y="472" width="256" height="44" rx="8"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#24292E" text-anchor="middle">
+    <text x="719" y="448">Home Care Packages</text>
+    <text x="782" y="500">Residential Aged Care</text>
+  </g>
+
+  <!-- ZONE 3: ACUTE CARE -->
+  <text x="1204" y="122" font-size="25" fill="#58595B" text-anchor="middle" letter-spacing="1.5">ACUTE CARE</text>
+  <rect x="1026" y="140" width="356" height="572" rx="4" fill="none" stroke="#8CC63F" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g fill="#8CC63F">
+    <rect x="1048" y="540" width="252" height="44" rx="8"/>
+    <rect x="1090" y="592" width="214" height="44" rx="8"/>
+    <rect x="1140" y="644" width="120" height="44" rx="8"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#24292E" text-anchor="middle">
+    <text x="1174" y="568">Emergency Department</text>
+    <text x="1197" y="620">Regional Hospital</text>
+    <text x="1200" y="672">ICU</text>
+  </g>
+
+</svg>
